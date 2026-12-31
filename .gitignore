@@ -1,14 +1,12 @@
-**/__pycache__
+.venv/
+__pycache__/
 *.pyc
-.venv
-
-data/*.html
-data/*.json
-
-lib
-
-GeekNews-MCP-Server/
+.pytest_cache/
 
 .env
+.env.*
+!.env.example
+
+data/
 
 .DS_Store
